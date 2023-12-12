@@ -46,7 +46,7 @@ local promise = ltl:Spells(IDs)
 
 Creates a promise with all lists
 ```lua
-local promise = ltl:Spells([quests, items, spells])
+local promise = ltl:Everythings([quests, items, spells])
 ```
 | Arg    | Type  | Description                |
 | ------ | ----- | -------------------------- |
@@ -141,3 +141,48 @@ promise:FailWithChecked(callback)
 | Arg      | Type     | Description              |
 | -------- | -------- | ------------------------ |
 | callback | function | `function(promise, id, loadType)`<br>`promise` - current promise<br>`id` - Loaded ID<br>`loadType` - type of id (quest, item, spell)|
+<br>
+<br>
+
+Returns whether the quest ID is cached in the current promise
+```lua
+local isCached = promise:IsQuestCached(questID)
+```
+| Arg      | Type     | Description |
+| -------- | -------- | ----------- |
+| questID  | number   | quest ID    |
+
+Returns
+| Arg      | Type     | Description |
+| -------- | -------- | ----------- |
+| isCached | boolean  | quest is cached (`true` or `false`) |
+<br>
+<br>
+
+Returns whether the item ID is cached in the current promise
+```lua
+local isCached = promise:IsItemCached(questID)
+```
+| Arg      | Type     | Description |
+| -------- | -------- | ----------- |
+| itemID   | number   | item ID     |
+
+Returns
+| Arg      | Type     | Description |
+| -------- | -------- | ----------- |
+| isCached | boolean  | item is cached (`true` or `false`) |
+<br>
+<br>
+
+Returns whether the spell ID is cached in the current promise
+```lua
+local isCached = promise:IsSpellCached(questID)
+```
+| Arg      | Type     | Description |
+| -------- | -------- | ----------- |
+| spellID  | number   | spell ID     |
+
+Returns
+| Arg      | Type     | Description |
+| -------- | -------- | ----------- |
+| isCached | boolean  | spell is cached (`true` or `false`) |
