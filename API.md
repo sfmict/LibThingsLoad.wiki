@@ -44,6 +44,18 @@ local promise = ltl:Spells(IDs)
 <br>
 <br>
 
+Creates a promise with all lists
+```lua
+local promise = ltl:Spells([quests, items, spells])
+```
+| Arg    | Type  | Description                |
+| ------ | ----- | -------------------------- |
+| quests | table | quest ID table ({1,2,3,4}) |
+| items  | table | item ID table ({1,2,3,4})  |
+| spells | table | spell ID table ({1,2,3,4}) |
+<br>
+<br>
+
 Creates a promise
 ```lua
 local promise = ltl:CreatePromise()
