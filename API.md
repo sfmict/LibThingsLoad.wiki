@@ -46,13 +46,13 @@ local promise = ltl:Spells(IDs)
 
 Creates a promise with all lists
 ```lua
-local promise = ltl:Everythings([quests, items, spells])
+local promise = ltl:Everythings([items, spells, quests])
 ```
 | Arg    | Type  | Description                |
 | ------ | ----- | -------------------------- |
-| quests | table | quest ID table ({1,2,3,4}) |
 | items  | table | item ID table ({1,2,3,4})  |
 | spells | table | spell ID table ({1,2,3,4}) |
+| quests | table | quest ID table ({1,2,3,4}) |
 <br>
 <br>
 
